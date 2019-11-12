@@ -1,4 +1,4 @@
-BOM - Makes one pump
+# BOM - Makes one pump
 
 1x Prusa i3 Gen 1 3D printer
 
