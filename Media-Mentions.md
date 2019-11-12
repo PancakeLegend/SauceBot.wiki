@@ -1,5 +1,3 @@
-## Media Mentions
-
 ### v1-5 (2019)
 
 Reddit:
