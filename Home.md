@@ -1,3 +1,3 @@
 Welcome to the SauceBot wiki!
 
-Media Mentions
+[Media Mentions](https://github.com/PancakeLegend/SauceBot/wiki/Media-Mentions)
