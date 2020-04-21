@@ -11,14 +11,29 @@ Attach main pump plate with spacer behind with socket head M3 screws. Regular ca
 Insert rear half of the tube clamp and locate spacing washers over holes.
 
 ![SauceBot Build](https://github.com/PancakeLegend/SauceBot/blob/master/Build%20Photos/SauceBot%20Build%2005.jpg?raw=true)
-Locate main pump wall and attach with M4 screws with spacing washers beneath head. 
+Locate main pump wall and attach with 4x M4 screws with spacing washers beneath head. 
 
-![SauceBot Build](https://github.com/PancakeLegend/SauceBot/blob/master/Build%20Photos/SauceBot%20Build%2006.jpg?raw=true)
+![Front Plate](https://github.com/PancakeLegend/SauceBot/blob/master/Build%20Photos/SauceBot%20Build%2006.jpg?raw=true)
+Front plate with front half of tube gripper and mounting screws.
 
-![SauceBot Build](https://github.com/PancakeLegend/SauceBot/blob/master/Build%20Photos/SauceBot%20Build%2007.jpg?raw=true)
+![Roller Assembly 01](https://github.com/PancakeLegend/SauceBot/blob/master/Build%20Photos/SauceBot%20Build%2007.jpg?raw=true)
+Roller Assembly Parts.
 
-![SauceBot Build](https://github.com/PancakeLegend/SauceBot/blob/master/Build%20Photos/SauceBot%20Build%2008.jpg?raw=true)
+![Roller Assembly 02](https://github.com/PancakeLegend/SauceBot/blob/master/Build%20Photos/SauceBot%20Build%2008.jpg?raw=true)
+Insert M4 screws through the acrylic plate with spacer washers on top. Note that this acrylic plates has larger holes that the M4 screws should fit through easily without screwing. 
 
-![SauceBot Build](https://github.com/PancakeLegend/SauceBot/blob/master/Build%20Photos/SauceBot%20Build%2009.jpg?raw=true)
+![Roller Assembly 03](https://github.com/PancakeLegend/SauceBot/blob/master/Build%20Photos/SauceBot%20Build%2009.jpg?raw=true)
+Stack the bearings and remaining spacing washer.
 
-![SauceBot Build](https://github.com/PancakeLegend/SauceBot/blob/master/Build%20Photos/SauceBot%20Build%2010.jpg?raw=true)
+![Roller Assembly 04](https://github.com/PancakeLegend/SauceBot/blob/master/Build%20Photos/SauceBot%20Build%2010.jpg?raw=true)
+Screw on the rear plate. Make sure that the flat of the D cut for the shaft is aligned on both plates. Slide the assembly to the edge of a table and screw from beneath. This is a difficult step.
+
+![Photo](https://github.com/PancakeLegend/SauceBot/blob/master/Build%20Photos/SauceBot%20Build%2011.jpg?raw=true)
+
+![Photo](https://github.com/PancakeLegend/SauceBot/blob/master/Build%20Photos/SauceBot%20Build%2012.jpg?raw=true)
+
+![Photo](https://github.com/PancakeLegend/SauceBot/blob/master/Build%20Photos/SauceBot%20Build%2013.jpg?raw=true)
+
+![Photo](https://github.com/PancakeLegend/SauceBot/blob/master/Build%20Photos/SauceBot%20Build%2014.jpg?raw=true)
+
+![Photo](https://github.com/PancakeLegend/SauceBot/blob/master/Build%20Photos/SauceBot%20Build%2015.jpg?raw=true)
