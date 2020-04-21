@@ -8,9 +8,10 @@ Mounting Bracket Parts
 Attach main pump plate with spacer behind with socket head M3 screws. Regular cap heads shown as that is what was available at the time of build, countersunk screws are preferable.
 
 ![Spacing Washers](https://github.com/PancakeLegend/SauceBot/blob/master/Build%20Photos/SauceBot%20Build%2004.jpg?raw=true)
-Insert rear tube gripper and M4 screws with spacing washers. 
+Insert rear half of the tube clamp and locate spacing washers over holes.
 
 ![SauceBot Build](https://github.com/PancakeLegend/SauceBot/blob/master/Build%20Photos/SauceBot%20Build%2005.jpg?raw=true)
+Locate main pump wall and attach with M4 screws with spacing washers beneath head. 
 
 ![SauceBot Build](https://github.com/PancakeLegend/SauceBot/blob/master/Build%20Photos/SauceBot%20Build%2006.jpg?raw=true)
 
