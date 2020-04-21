@@ -23,7 +23,7 @@ Stack the bearings and remaining spacing washer.
 Screw on the rear plate. Make sure that the flat of the D cut for the shaft is aligned on both plates. Slide the assembly to the edge of a table and screw from beneath. This is a difficult step.
 
 ![Insert Roller](https://github.com/PancakeLegend/SauceBot/blob/master/Build%20Photos/SauceBot%20Build%2011.jpg?raw=true)
-Insert roller.
+Insert roller over motor D-shaft.
 
 ![Fit Tube](https://github.com/PancakeLegend/SauceBot/blob/master/Build%20Photos/SauceBot%20Build%2012.jpg?raw=true)
 Fit tube between bearing pump wall by rolling the roller back and forth one bearing at a time.
@@ -43,12 +43,12 @@ Insert the tube gripper into the front plate and press the plate over the M4 scr
 Fit the screws in from the side. Make sure to locate the spacing washer between the top two layers of the stack. Do not tighten excessively.
 
 ![SauceBot Mounting Bracket Parts](https://github.com/PancakeLegend/SauceBot/blob/master/Build%20Photos/SauceBot%20Build%2002.jpg?raw=true)
-Mounting Bracket Parts
+Mounting Bracket Parts. This mounting bracket was designed to attach to the PRUSA i3 Mk1. It's unlikely that you'll be using the same 3D printer and will need to design your own mount.
 
-![Photo](https://github.com/PancakeLegend/SauceBot/blob/master/Build%20Photos/SauceBot%20Build%2017.jpg?raw=true)
+![Mount](https://github.com/PancakeLegend/SauceBot/blob/master/Build%20Photos/SauceBot%20Build%2017.jpg?raw=true)
 
-![Photo](https://github.com/PancakeLegend/SauceBot/blob/master/Build%20Photos/SauceBot%20Build%2018.jpg?raw=true)
+![Mount](https://github.com/PancakeLegend/SauceBot/blob/master/Build%20Photos/SauceBot%20Build%2018.jpg?raw=true)
 
-![Photo](https://github.com/PancakeLegend/SauceBot/blob/master/Build%20Photos/SauceBot%20Build%2019.jpg?raw=true)
+![Mount](https://github.com/PancakeLegend/SauceBot/blob/master/Build%20Photos/SauceBot%20Build%2019.jpg?raw=true)
 
-![Photo](https://github.com/PancakeLegend/SauceBot/blob/master/Build%20Photos/SauceBot%20Build%2020.jpg?raw=true)
+![Mount](https://github.com/PancakeLegend/SauceBot/blob/master/Build%20Photos/SauceBot%20Build%2020.jpg?raw=true)
