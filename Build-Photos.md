@@ -1,9 +1,6 @@
 ![SauceBot Pump Parts](https://github.com/PancakeLegend/SauceBot/blob/master/Build%20Photos/SauceBot%20Build%2001.jpg?raw=true)
 Pump Parts
 
-![SauceBot Mounting Bracket Parts](https://github.com/PancakeLegend/SauceBot/blob/master/Build%20Photos/SauceBot%20Build%2002.jpg?raw=true)
-Mounting Bracket Parts
-
 ![Main plate](https://github.com/PancakeLegend/SauceBot/blob/master/Build%20Photos/SauceBot%20Build%2003.jpg?raw=true)
 Attach main pump plate with spacer behind with socket head M3 screws. Regular cap heads shown as that is what was available at the time of build, countersunk screws are preferable.
 
@@ -42,8 +39,16 @@ Front plate with tube gripper and mounting screws.
 ![Locate Front Plate](https://github.com/PancakeLegend/SauceBot/blob/master/Build%20Photos/SauceBot%20Build%2015.jpg?raw=true)
 Insert the tube gripper into the front plate and press the plate over the M4 screws.
 
-![Photo](https://github.com/PancakeLegend/SauceBot/blob/master/Build%20Photos/SauceBot%20Build%2016.jpg?raw=true)
+![Front Plate Screws](https://github.com/PancakeLegend/SauceBot/blob/master/Build%20Photos/SauceBot%20Build%2016.jpg?raw=true)
+Fit the screws in from the side. Make sure to locate the spacing washer between the top two layers of the stack. Do not tighten excessively.
+
+![SauceBot Mounting Bracket Parts](https://github.com/PancakeLegend/SauceBot/blob/master/Build%20Photos/SauceBot%20Build%2002.jpg?raw=true)
+Mounting Bracket Parts
 
 ![Photo](https://github.com/PancakeLegend/SauceBot/blob/master/Build%20Photos/SauceBot%20Build%2017.jpg?raw=true)
 
 ![Photo](https://github.com/PancakeLegend/SauceBot/blob/master/Build%20Photos/SauceBot%20Build%2018.jpg?raw=true)
+
+![Photo](https://github.com/PancakeLegend/SauceBot/blob/master/Build%20Photos/SauceBot%20Build%2019.jpg?raw=true)
+
+![Photo](https://github.com/PancakeLegend/SauceBot/blob/master/Build%20Photos/SauceBot%20Build%2020.jpg?raw=true)
