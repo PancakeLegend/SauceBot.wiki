@@ -5,6 +5,7 @@ Pump Parts
 Mounting Bracket Parts
 
 ![SauceBot Build](https://github.com/PancakeLegend/SauceBot/blob/master/Build%20Photos/SauceBot%20Build%2003.jpg?raw=true)
+Attach main pump plate with spacer behind with socket head M3 screws. Regular cap heads shown as that is what was available at the time of build, countersunk screws are preferable.
 
 ![SauceBot Build](https://github.com/PancakeLegend/SauceBot/blob/master/Build%20Photos/SauceBot%20Build%2004.jpg?raw=true)
 
