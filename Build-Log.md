@@ -46,6 +46,7 @@ Fit the screws in from the side. Make sure to locate the spacing washer between 
 Mounting Bracket Parts. This mounting bracket was designed to attach to the PRUSA i3 Mk1. It's unlikely that you'll be using the same 3D printer and will need to design your own mount.
 
 ![Mount](https://github.com/PancakeLegend/SauceBot/blob/master/Build%20Photos/SauceBot%20Build%2017.jpg?raw=true)
+Assembled bracket.
 
 ![Finished](https://github.com/PancakeLegend/SauceBot/blob/master/Media/SauceBot%20-%20v1-5%20Scienceworks%20Robotica.jpg?raw=true)
 Complete
