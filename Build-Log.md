@@ -49,6 +49,4 @@ Mounting Bracket Parts. This mounting bracket was designed to attach to the PRUS
 
 ![Mount](https://github.com/PancakeLegend/SauceBot/blob/master/Build%20Photos/SauceBot%20Build%2018.jpg?raw=true)
 
-![Mount](https://github.com/PancakeLegend/SauceBot/blob/master/Build%20Photos/SauceBot%20Build%2019.jpg?raw=true)
-
-![Mount](https://github.com/PancakeLegend/SauceBot/blob/master/Build%20Photos/SauceBot%20Build%2020.jpg?raw=true)
+![Finished](https://github.com/PancakeLegend/SauceBot/blob/master/Media/SauceBot%20-%20v1-5%20Scienceworks%20Robotica.jpg?raw=true)
