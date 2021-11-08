@@ -8,7 +8,7 @@ TikTok: [robbiebell8](https://www.tiktok.com/@robbiebell8/video/7025035645785591
 
 Daily Mail UK:
 
-[Snags of the future: Bunnings wows with its 'SauceBot' machine](https://www.dailymail.co.uk/femail/article-10173985/Bunnings-wows-saucebot-dispenses-tomato-sauce-mustard-sausage-sizzles.html) 2021-11-07
+[Snags of the future: Bunnings wows with its 'SauceBot' machine](https://www.dailymail.co.uk/femail/article-10173985/Bunnings-wows-saucebot-dispenses-tomato-sauce-mustard-sausage-sizzles.html)
 
 ### v1-5 (2019)
 
