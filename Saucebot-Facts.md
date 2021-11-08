@@ -14,4 +14,4 @@
 
     - You can hit the button 10 times if you really want, we don't care, but that would be an awful lot of sauce. If anything it's a little over-generous with how much it dispenses in a cycle.
 
-* It's a fantastic way to explain the kinds of things we do at our hackerspace, which can otherwise be quite tricky to do in 10 seconds or less.
+* It's a fantastic way to explain the kinds of things we do at our hackerspace which can otherwise be quite tricky to do in 10 seconds or less otherwise.
