@@ -2,9 +2,9 @@
 
 News.com.au:
 
-[Bunnings SauceBot adds new technology to sausage sizzles](https://www.news.com.au/finance/business/retail/bunnings-saucebot-adds-new-technology-to-sausage-sizzles/news-story/64df5cf758dafe7b558e1d5f2aafd17f?amp) 2021-11-08
+[Bunnings SauceBot adds new technology to sausage sizzles](https://www.news.com.au/finance/business/retail/bunnings-saucebot-adds-new-technology-to-sausage-sizzles/news-story/64df5cf758dafe7b558e1d5f2aafd17f?amp)
 
-TikTok: [robbiebell8](https://www.tiktok.com/@robbiebell8/video/7025035645785591042) 2021-11-08
+TikTok: [robbiebell8](https://www.tiktok.com/@robbiebell8/video/7025035645785591042)
 
 Daily Mail UK:
 
