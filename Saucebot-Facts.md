@@ -2,7 +2,7 @@
 
 * We first started talking about it as a gag, but built it because it was a fun challenge.
 
-    - Pushing mustard through a tube is a non-trivial thing. The pumps are peristaltic, and of our own design and built entirely at our hackerspace with only a few bucks worth of materials. It went through several rounds of iteration and is very reliably now. The plans for the pump are freely available... it's open *sauce*. 
+    - Pushing mustard through a tube is a non-trivial thing. The pumps are peristaltic and of our own design, built entirely at our hackerspace with only a few bucks worth of materials. It went through several rounds of iteration and is very reliably now. The plans for the pump are freely available... it's open *sauce*. 
 
     - Yes, we repurposed a 3D printer for the X/Y platform just because that was a pragmatic approach.
 
