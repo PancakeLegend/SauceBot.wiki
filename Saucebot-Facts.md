@@ -10,7 +10,7 @@
 
 * Saucebot ruled a day on Reddit at the top of both r/Australia and r/ShittyRobots for a full 24 hours. This was Saucebot's proudest day.
 
-* If you hit both buttons at once, it will do whichever registered first.
+* If you hit both buttons at once it will do whichever registered first.
 
     - You can hit the button 10 times if you really want, we don't care, but that would be an awful lot of sauce. If anything it's a little over-generous with how much it dispenses in a cycle.
 
