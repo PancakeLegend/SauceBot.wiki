@@ -1,4 +1,4 @@
-1. It was designed and built before COVID was a thing, but it is inherently more hygenic than letting randos touch squeeze bottles.
+1. It was designed and built before COVID was a thing, but it is inherently more hygienic than letting randos touch squeeze bottles. It's understandable that people might think it was a reaction to a public health issue, but that's really just a coincidence.
 
 2. We first started talking about it as a gag, but built it because it was a fun challenge.
 
