@@ -4,7 +4,7 @@ News.com.au: https://www.news.com.au/finance/business/retail/bunnings-saucebot-a
 
 TikTok: https://www.tiktok.com/@robbiebell8/video/7025035645785591042 2021-11-08
 
-Daily Mail UK: https://www.dailymail.co.uk/femail/article-10173985/Bunnings-wows-saucebot-dispenses-tomato-sauce-mustard-sausage-sizzles.html
+Daily Mail UK: [Snags of the future: Bunnings wows with its 'SauceBot' machine](https://www.dailymail.co.uk/femail/article-10173985/Bunnings-wows-saucebot-dispenses-tomato-sauce-mustard-sausage-sizzles.html)
 
 ### v1-5 (2019)
 
