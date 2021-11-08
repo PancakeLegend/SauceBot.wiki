@@ -2,7 +2,7 @@
 
     - Pushing mustard through a tube is a non-trivial thing. The pumps are peristaltic and of our own design, built entirely at our hackerspace with only a few bucks worth of materials. It went through several rounds of iteration and is very reliably now. The plans for the pump are freely available... it's open *sauce*. 
 
-    - Yes, we repurposed a Prusa i3 3D printer for the X/Y platform just because that was a pragmatic approach.
+    - Yes, we repurposed a Mk1 Prusa i3 3D printer for the X/Y platform just because that was a pragmatic approach.
 
 * It was designed and built before COVID was a thing, but it is inherently more hygienic than letting randos touch squeeze bottles. It's understandable that people might think it was a reaction to a public health issue, but that's just a coincidence.
 
