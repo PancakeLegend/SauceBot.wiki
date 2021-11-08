@@ -6,6 +6,8 @@
 
 * It was designed and built before COVID was a thing, but it is inherently more hygienic than letting randos touch squeeze bottles. It's understandable that people might think it was a reaction to a public health issue, but that's just a coincidence.
 
+* The food-grade silicon sauce tubes are replaced with fresh tube before each outing.
+
 * People seem to really love it in person, more than you know. We love seeing their reactions, it's quite fulfilling.
 
 * Saucebot ruled a day on Reddit at the top of both r/Australia and r/ShittyRobots for a full 24 hours. This was Saucebot's proudest day.
