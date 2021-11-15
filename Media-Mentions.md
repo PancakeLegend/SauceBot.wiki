@@ -1,5 +1,9 @@
 ### v1-5 (2021)
 
+7 News Adelaide:
+[Saucebot Revolutionises Bunnings Snags](https://www.facebook.com/7NEWSAdelaide/videos/saucebot-revolutionises-bunnings-snags/285271600161642/)
+
+
 News.com.au:
 
 [Bunnings SauceBot adds new technology to sausage sizzles](https://www.news.com.au/finance/business/retail/bunnings-saucebot-adds-new-technology-to-sausage-sizzles/news-story/64df5cf758dafe7b558e1d5f2aafd17f?amp)
