@@ -14,6 +14,10 @@ Daily Mail UK:
 
 [Snags of the future: Bunnings wows with its 'SauceBot' machine](https://www.dailymail.co.uk/femail/article-10173985/Bunnings-wows-saucebot-dispenses-tomato-sauce-mustard-sausage-sizzles.html)
 
+Taste.com.au
+
+[OMG, there’s a Bunnings sausage sizzle robot that dispenses sauce for you](https://www.taste.com.au/food-news/bunnings-hawthorne-saucebot-sausage-sizzle-video/tqmp2oyi)
+
 ### v1-5 (2019)
 
 
