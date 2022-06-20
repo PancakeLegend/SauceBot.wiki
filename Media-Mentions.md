@@ -1,3 +1,16 @@
+### v1-5 (2022)
+
+Daily Mail:
+
+TikTok: [behindtheshades](https://www.tiktok.com/@behindtheeshades/video/7110824728809573634?is_from_webapp=1&sender_device=pc&web_id=7087472282276218369)
+
+[Bunnings customers are treated to an epic 'sauce bot' machine](https://www.dailymail.co.uk/femail/food/article-10932839/Bunnings-Warehouse-impresses-shoppers-machine-dispenses-cause-sausages.html)
+
+Deliciousfood.com:
+
+[Bunnings Warehouse impresses patrons](https://deleciousfood.com/bunnings-warehouse-impresses-buyers-with-the-machine-that-distributes-the-case-on-sausages/)
+
+
 ### v1-5 (2021)
 
 7 News Adelaide:
@@ -9,8 +22,6 @@ News.com.au:
 [Bunnings SauceBot adds new technology to sausage sizzles](https://www.news.com.au/finance/business/retail/bunnings-saucebot-adds-new-technology-to-sausage-sizzles/news-story/64df5cf758dafe7b558e1d5f2aafd17f?amp)
 
 TikTok: [robbiebell8](https://www.tiktok.com/@robbiebell8/video/7025035645785591042)
-
-TikTok: [behindtheshades](https://www.tiktok.com/@behindtheeshades/video/7110824728809573634?is_from_webapp=1&sender_device=pc&web_id=7087472282276218369)
 
 Daily Mail UK:
 
