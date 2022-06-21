@@ -2,6 +2,11 @@
 
 TikTok: [behindtheshades](https://www.tiktok.com/@behindtheeshades/video/7110824728809573634?is_from_webapp=1&sender_device=pc&web_id=7087472282276218369)
 
+News.com.au:
+
+[Bunnings snags’ new upgrade with ‘Saucebot’ goes viral on TikTok](https://www.news.com.au/lifestyle/food/eat/bunnings-snags-new-upgrade-with-saucebot-goes-viral-on-tiktok/news-story/324e66c61af2ada6cb6b4f358c733f69)
+
+
 Daily Mail UK:
 
 [Bunnings customers are treated to an epic 'sauce bot' machine](https://www.dailymail.co.uk/femail/food/article-10932839/Bunnings-Warehouse-impresses-shoppers-machine-dispenses-cause-sausages.html)
