@@ -6,6 +6,8 @@ News.com.au:
 
 [Bunnings snags’ new upgrade with ‘Saucebot’ goes viral on TikTok](https://www.news.com.au/lifestyle/food/eat/bunnings-snags-new-upgrade-with-saucebot-goes-viral-on-tiktok/news-story/324e66c61af2ada6cb6b4f358c733f69)
 
+Herald Sun:
+[Frenzy over Bunnings’ ‘genius’ snag invention](https://www.heraldsun.com.au/lifestyle/food/bunnings-snags-new-upgrade-with-saucebot-goes-viral-on-tiktok/news-story/324e66c61af2ada6cb6b4f358c733f69)
 
 Daily Mail UK:
 
