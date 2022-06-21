@@ -2,20 +2,14 @@
 
 TikTok: [behindtheshades](https://www.tiktok.com/@behindtheeshades/video/7110824728809573634?is_from_webapp=1&sender_device=pc&web_id=7087472282276218369)
 
-News.com.au:
-
-[Bunnings snags’ new upgrade with ‘Saucebot’ goes viral on TikTok](https://www.news.com.au/lifestyle/food/eat/bunnings-snags-new-upgrade-with-saucebot-goes-viral-on-tiktok/news-story/324e66c61af2ada6cb6b4f358c733f69)
+News.com.au: [Bunnings snags’ new upgrade with ‘Saucebot’ goes viral on TikTok](https://www.news.com.au/lifestyle/food/eat/bunnings-snags-new-upgrade-with-saucebot-goes-viral-on-tiktok/news-story/324e66c61af2ada6cb6b4f358c733f69)
 
 Herald Sun:
 [Frenzy over Bunnings’ ‘genius’ snag invention](https://www.heraldsun.com.au/lifestyle/food/bunnings-snags-new-upgrade-with-saucebot-goes-viral-on-tiktok/news-story/324e66c61af2ada6cb6b4f358c733f69)
 
-Daily Mail UK:
+Daily Mail UK: [Bunnings customers are treated to an epic 'sauce bot' machine](https://www.dailymail.co.uk/femail/food/article-10932839/Bunnings-Warehouse-impresses-shoppers-machine-dispenses-cause-sausages.html)
 
-[Bunnings customers are treated to an epic 'sauce bot' machine](https://www.dailymail.co.uk/femail/food/article-10932839/Bunnings-Warehouse-impresses-shoppers-machine-dispenses-cause-sausages.html)
-
-Deliciousfood.com:
-
-[Bunnings Warehouse impresses patrons](https://deleciousfood.com/bunnings-warehouse-impresses-buyers-with-the-machine-that-distributes-the-case-on-sausages/)
+Deliciousfood.com: [Bunnings Warehouse impresses patrons](https://deleciousfood.com/bunnings-warehouse-impresses-buyers-with-the-machine-that-distributes-the-case-on-sausages/)
 
 
 ### v1-5 (2021)
