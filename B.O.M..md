@@ -61,3 +61,7 @@ Laser cut parts:
 
 6mm acrylic plate
 
+# Silicone Tube
+6mm silicone tube with 1mm thick walls
+(Specifically, the 4x6mm option in this [AliExpress link](https://www.aliexpress.us/item/2251832672147866.html)) 
+
