@@ -5,9 +5,7 @@
 480mm 4mm ID x 6mm OD  food grade silicone tube
 (Specifically, the 4x6mm option in this [AliExpress link](https://www.aliexpress.us/item/2251832672147866.html)) 
 
-2x empty sauce bottles
-
-2x sauce bottle lids
+[GRILLTIDER Squeeze bottle](https://www.ikea.com/au/en/p/grilltider-squeeze-bottle-plastic-transparent-40444608/)
 
 6mm acrylic tube plate
 
