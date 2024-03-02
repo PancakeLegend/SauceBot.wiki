@@ -17,9 +17,9 @@
 
 2x M4 30mm SS socket head screws
 
-4x M4 SS flange nut
+2x M4 SS flange nut
 
-10 x M4 Nylon washers
+10 x M4x8x1mm Nylon washers
 
 ## Laser cut parts:
 6mm NEMA17 face plate spacer
