@@ -3,6 +3,7 @@
 1x Prusa i3 Gen 1 3D printer
 
 480mm 4mm ID x 6mm OD  food grade silicone tube
+(Specifically, the 4x6mm option in this [AliExpress link](https://www.aliexpress.us/item/2251832672147866.html)) 
 
 2x empty sauce bottles
 
@@ -60,8 +61,4 @@ Laser cut parts:
 6mm acrylic spacer
 
 6mm acrylic plate
-
-# Silicone Tube
-6mm silicone tube with 1mm thick walls
-(Specifically, the 4x6mm option in this [AliExpress link](https://www.aliexpress.us/item/2251832672147866.html)) 
 
