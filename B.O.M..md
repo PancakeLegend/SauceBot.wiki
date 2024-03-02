@@ -11,9 +11,9 @@
 
 # Pump Body:
 ## Hardware:
-4x M3 12mm SS socket head screws (Countersunk would be better)
+4x M3 12mm SS socket head screws (16mm if countersunk (Preferred))
 
-4x M4 12mm SS socket head screws (16mm if Countersunk)
+4x M4 12mm SS socket head screws
 
 2x M4 30mm SS socket head screws
 
